@@ -22,3 +22,6 @@
 [submodule "apps/STM32F0_TEMPLATE"]
 	path = apps/STM32F0_TEMPLATE
 	url = https://github.com/anch0riteryan/STM32F0_TEMPLATE.git
+[submodule "apps/STM32F1_TEMPLATE"]
+	path = apps/STM32F1_TEMPLATE
+	url = https://github.com/anch0riteryan/STM32F1_TEMPLATE.git
