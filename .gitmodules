@@ -1,0 +1,15 @@
+[submodule "FreeRTOS"]
+	path = FreeRTOS
+	url = https://github.com/FreeRTOS/FreeRTOS.git
+[submodule "FreeRTOS-LTS"]
+	path = FreeRTOS-LTS
+	url = https://github.com/FreeRTOS/FreeRTOS-LTS.git
+[submodule "st_dev_pack/STM32CubeF0"]
+	path = st_dev_pack/STM32CubeF0
+	url = https://github.com/STMicroelectronics/STM32CubeF0.git
+[submodule "st_dev_pack/STM32CubeF1"]
+	path = st_dev_pack/STM32CubeF1
+	url = https://github.com/STMicroelectronics/STM32CubeF1.git
+[submodule "st_dev_pack/STM32CubeF4"]
+	path = st_dev_pack/STM32CubeF4
+	url = https://github.com/STMicroelectronics/STM32CubeF4.git
