@@ -19,3 +19,6 @@
 [submodule "CMSIS-DSP"]
 	path = CMSIS-DSP
 	url = https://github.com/ARM-software/CMSIS-DSP.git
+[submodule "apps/STM32F0_TEMPLATE"]
+	path = apps/STM32F0_TEMPLATE
+	url = https://github.com/anch0riteryan/STM32F0_TEMPLATE.git
